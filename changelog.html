@@ -35,6 +35,35 @@ tailwind.config = { darkMode:'class', theme:{ extend:{ fontFamily:{ sans:['Inter
       <!-- Timeline line -->
       <div class="absolute left-6 top-0 bottom-0 w-px bg-gray-200 dark:bg-white/10"></div>
 
+      <!-- v0.3.0 -->
+      <div class="relative pl-12">
+        <div class="absolute left-4 top-1 w-5 h-5 rounded-full bg-brand-500 border-4 border-white dark:border-[#0a0a14]"></div>
+        <div class="p-6 rounded-2xl bg-gray-50 dark:bg-white/[0.02] border border-gray-200 dark:border-white/5">
+          <div class="flex items-center gap-3 mb-3 flex-wrap">
+            <span class="px-3 py-1 rounded-full bg-brand-100 dark:bg-brand-500/10 text-brand-600 dark:text-brand-400 text-xs font-bold">v0.3.0</span>
+            <span class="text-sm text-gray-400">Novembre 2026</span>
+            <span class="px-2 py-0.5 rounded-full bg-green-100 dark:bg-green-500/10 text-green-600 dark:text-green-400 text-xs font-semibold" data-fr="Dernière version" data-en="Latest">Dernière version</span>
+          </div>
+          <h3 class="font-bold text-gray-900 dark:text-white mb-3" data-fr="Ultra-léger, pause Windows, sous-titres, export" data-en="Ultra-light, Windows pause, subtitles, export">Ultra-léger, pause Windows, sous-titres, export</h3>
+          <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+            <li class="flex items-start gap-2"><i class="fas fa-plus text-green-500 dark:text-green-400 text-xs mt-1"></i> <span data-fr="Application ultra-légère : yt-dlp téléchargé à la demande (~65 Mo au lieu de ~100 Mo)" data-en="Ultra-light app: yt-dlp downloaded on demand (~65 MB instead of ~100 MB)">Application ultra-légère : yt-dlp téléchargé à la demande (~65 Mo au lieu de ~100 Mo)</span></li>
+            <li class="flex items-start gap-2"><i class="fas fa-plus text-green-500 dark:text-green-400 text-xs mt-1"></i> <span data-fr="Icônes SVG inline (sprite de 19 Ko, fin de la dépendance Font Awesome)" data-en="Inline SVG icons (19 KB sprite, no more Font Awesome dependency)">Icônes SVG inline (sprite de 19 Ko, fin de la dépendance Font Awesome)</span></li>
+            <li class="flex items-start gap-2"><i class="fas fa-plus text-green-500 dark:text-green-400 text-xs mt-1"></i> <span data-fr="Pause / reprise sur Windows via NtSuspendProcess" data-en="Pause / resume on Windows via NtSuspendProcess">Pause / reprise sur Windows via NtSuspendProcess</span></li>
+            <li class="flex items-start gap-2"><i class="fas fa-plus text-green-500 dark:text-green-400 text-xs mt-1"></i> <span data-fr="Téléchargement des sous-titres (option dans les paramètres)" data-en="Subtitle download (option in settings)">Téléchargement des sous-titres (option dans les paramètres)</span></li>
+            <li class="flex items-start gap-2"><i class="fas fa-plus text-green-500 dark:text-green-400 text-xs mt-1"></i> <span data-fr="Export de l'historique en JSON" data-en="History export to JSON">Export de l'historique en JSON</span></li>
+            <li class="flex items-start gap-2"><i class="fas fa-plus text-green-500 dark:text-green-400 text-xs mt-1"></i> <span data-fr="Mode sombre automatique selon le système" data-en="Automatic dark mode based on system preference">Mode sombre automatique selon le système</span></li>
+            <li class="flex items-start gap-2"><i class="fas fa-plus text-green-500 dark:text-green-400 text-xs mt-1"></i> <span data-fr="Focus trap dans les modales (accessibilité clavier)" data-en="Focus trap in modals (keyboard accessibility)">Focus trap dans les modales (accessibilité clavier)</span></li>
+            <li class="flex items-start gap-2"><i class="fas fa-plus text-green-500 dark:text-green-400 text-xs mt-1"></i> <span data-fr="CI : tests unitaires, clippy, fmt, build multi-plateforme" data-en="CI: unit tests, clippy, fmt, multi-platform build">CI : tests unitaires, clippy, fmt, build multi-plateforme</span></li>
+            <li class="flex items-start gap-2"><i class="fas fa-bug text-orange-500 dark:text-orange-400 text-xs mt-1"></i> <span data-fr="Fix modal paramètres malformée, variables CSS manquantes" data-en="Fix malformed settings modal, missing CSS variables">Fix modal paramètres malformée, variables CSS manquantes</span></li>
+            <li class="flex items-start gap-2"><i class="fas fa-bug text-orange-500 dark:text-orange-400 text-xs mt-1"></i> <span data-fr="Fix crash bulk download, NaN sur paramètres" data-en="Fix bulk download crash, NaN on settings">Fix crash bulk download, NaN sur paramètres</span></li>
+            <li class="flex items-start gap-2"><i class="fas fa-bug text-orange-500 dark:text-orange-400 text-xs mt-1"></i> <span data-fr="Fix i18n : libellés paramètres, toasts, drop overlay" data-en="Fix i18n: settings labels, toasts, drop overlay">Fix i18n : libellés paramètres, toasts, drop overlay</span></li>
+          </ul>
+          <div class="mt-4">
+            <a href="https://github.com/akaletekoffilevis/youtube-downloader/releases/tag/v0.3.0" target="_blank" rel="noopener noreferrer" class="text-xs text-brand-500 dark:text-brand-400 hover:text-brand-600 dark:hover:text-brand-300 font-semibold" data-fr="Voir sur GitHub" data-en="View on GitHub">Voir sur GitHub <i class="fas fa-external-link-alt ml-1"></i></a>
+          </div>
+        </div>
+      </div>
+
       <!-- v0.2.1 -->
       <div class="relative mb-10 sm:mb-12 pl-12 sm:pl-16">
         <div class="absolute left-4 top-1 w-5 h-5 rounded-full bg-brand-500 border-4 border-white dark:border-[#0a0a14]"></div>
@@ -42,7 +71,6 @@ tailwind.config = { darkMode:'class', theme:{ extend:{ fontFamily:{ sans:['Inter
           <div class="flex items-center gap-3 mb-3">
             <span class="px-3 py-1 rounded-full bg-brand-100 dark:bg-brand-500/10 text-brand-600 dark:text-brand-400 text-xs font-bold">v0.2.1</span>
             <span class="text-sm text-gray-400">19 Juillet 2026</span>
-            <span class="px-2 py-0.5 rounded-full bg-green-100 dark:bg-green-500/10 text-green-600 dark:text-green-400 text-xs font-semibold" data-fr="Dernière version" data-en="Latest">Dernière version</span>
           </div>
           <h3 class="font-bold text-gray-900 dark:text-white mb-3" data-fr="Auto-update, multi-sélection, performances" data-en="Auto-update, multi-select, performance">Auto-update, multi-sélection, performances</h3>
           <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-400">
