@@ -219,6 +219,21 @@ function injectSkipLink() {
   if (main && !main.id) main.id = 'main-content';
 }
 
+/* ===== Analytics (GA4) ===== */
+(function () {
+  const GA_ID = 'G-3W35120B94';
+  if (!GA_ID) return;
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  window.gtag = gtag;
+  gtag('js', new Date());
+  gtag('config', GA_ID, { anonymize_ip: true });
+})();
+
 /* ===== Init ===== */
 document.addEventListener('DOMContentLoaded', () => {
   injectSkipLink();
