@@ -1,5 +1,8 @@
 /* ===== Theme ===== */
-const theme = localStorage.getItem('yt-theme') || 'dark';
+let theme = localStorage.getItem('yt-theme');
+if (!theme) {
+  theme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+}
 function applyTheme(t) {
   document.documentElement.classList.toggle('dark', t === 'dark');
   document.documentElement.classList.toggle('light', t === 'light');
@@ -101,8 +104,8 @@ function renderNav() {
           </a>
           <div class="hidden md:flex items-center gap-1">${navLinks}</div>
           <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-            <button onclick="toggleLang()" class="px-2 sm:px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-500 dark:text-gray-400 hover:bg-indigo-500 hover:text-white hover:border-indigo-500 transition-all" id="lang-btn">EN</button>
-            <button onclick="toggleTheme()" class="p-2 rounded-lg bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-500 dark:text-gray-400 hover:bg-indigo-50 dark:hover:bg-indigo-500/10 transition-all">
+            <button onclick="toggleLang()" aria-label="Changer la langue" class="px-2 sm:px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-500 dark:text-gray-400 hover:bg-indigo-500 hover:text-white hover:border-indigo-500 transition-all" id="lang-btn">EN</button>
+            <button onclick="toggleTheme()" aria-label="Changer le thème" class="p-2 rounded-lg bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-500 dark:text-gray-400 hover:bg-indigo-50 dark:hover:bg-indigo-500/10 transition-all">
               <i id="theme-icon" class="fas ${theme==='dark'?'fa-sun':'fa-moon'} text-sm"></i>
             </button>
             <a href="https://github.com/akaletekoffilevis/youtube-downloader" target="_blank" class="hidden sm:flex items-center gap-2 px-3 py-1.5 text-xs font-semibold rounded-lg bg-gray-100 dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-white/10 transition-all">
@@ -203,8 +206,22 @@ async function loadDownloads() {
   }
 }
 
+/* ===== Skip link ===== */
+function injectSkipLink() {
+  if (document.getElementById('skip-link')) return;
+  const a = document.createElement('a');
+  a.id = 'skip-link';
+  a.href = '#main-content';
+  a.textContent = 'Aller au contenu principal';
+  a.className = 'sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-2 focus:bg-indigo-600 focus:text-white focus:rounded-lg';
+  document.body.insertBefore(a, document.body.firstChild);
+  const main = document.querySelector('main') || document.querySelector('section');
+  if (main && !main.id) main.id = 'main-content';
+}
+
 /* ===== Init ===== */
 document.addEventListener('DOMContentLoaded', () => {
+  injectSkipLink();
   renderNav();
   renderFooter();
   applyLang();

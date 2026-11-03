@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.2.0-6366f1?style=flat-square" alt="Version"/>
+  <img src="https://img.shields.io/badge/version-0.2.1-6366f1?style=flat-square" alt="Version"/>
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"/>
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey?style=flat-square" alt="Platform"/>
   <img src="https://img.shields.io/badge/deploy-Vercel-000?style=flat-square&logo=vercel" alt="Vercel"/>
@@ -91,7 +91,7 @@ python3 -m http.server 8080
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=465
 SMTP_USER=koffilevis21@gmail.com
-SMTP_PASS=ydkv xobs uylu gifz
+SMTP_PASS=your-gmail-app-password-here
 CONTACT_EMAIL=koffilevis21@gmail.com
 ```
 
