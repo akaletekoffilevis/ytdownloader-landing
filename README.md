@@ -60,7 +60,7 @@ Site web officiel de l'application **YouTube Downloader**. Site multi-pages dép
 - **Bilingue FR/EN** — Toggle avec sauvegarde localStorage
 - **Liens de téléchargement** — Dynamiques depuis GitHub API (`releases/latest`)
 - **Contact form** — Envoi server-side via Vercel, CORS géré
-- **Google Analytics** — Tracking ID `G-3W35120B94`
+- **Google Analytics** — Tracking ID `G-3W35120B94` (actif, IP anonymisée)
 - **OG Tags** — Open Graph + Twitter Card pour SEO
 
 ---
